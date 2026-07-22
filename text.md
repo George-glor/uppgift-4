@@ -1,3 +1,5 @@
+# Del 1- Skillnaden mellan feltyper
+
 # Syntaxfel
 Det uppstår när koden bryter mot Pythons grammatiska regler
 if x == 5
@@ -22,3 +24,10 @@ Programmet startar och körs, men kraschar under körning eftersom något ovänt
 
 list =[10 , 20 , 30]
 print (list[5]) # index 5 finns inte
+
+# Del 4- Reflektion
+1. Det är användbart , eftersom man först kan planera hur programmet ska fungera utan att tänka på syntax. Det gör lättare att förstå logiken.
+
+2. Pseudokod hjälper till att hitta misstag innan man skriver riktig kod.
+
+3.Jag har lärt mig att planering gör det lättare att hitta och rätta fel.
